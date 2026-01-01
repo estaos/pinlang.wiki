@@ -59,6 +59,23 @@ type Node<T> {
 }
 ```
 
-item is a pointer to some generic type. Note that just like with functions the type paramaters can also be bound.
+item is a pointer to some generic type. Note that just like with functions the type parameters can also be bound.
 
+#### Adding methods to a struct
 
+```js
+type Node<T> {
+  left: T*;
+  right: T*;
+}
+
+function Node<T>.nonNon(self: Node<T>) {
+  if(self.left == null) {
+    return self.left;
+  } else {
+    return self.right;
+  }
+}
+```
+
+Notice that the type parameters need to be redefined and must match up with the ones in the type.
