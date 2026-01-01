@@ -11,7 +11,7 @@
 1. char - 8 bit ASCII character
 
 ### Logical
-1. boolean
+1. boolean - 8 bits in memory
 
 String class built into the standard library will make use of an array of char and int8.
 
@@ -21,8 +21,18 @@ String class built into the standard library will make use of an array of char a
 
 ### Casting rules
 
-1. char can be casted to int8
-2. An integer type can be casted to another integer type if the integer type it is being casted to is smaller  than or equal to it. For example. int16 can be casted to int8 but not the otherway around. This is to prevent memory leaks. We cannot allow the reading of 
+1. char can be casted to and from an int8.
+2. An integer type can be casted to another integer type. Since char can be casted to int8 and int8 can be casted to any integer type, char can be casted to any integer type.
+3. A float type can be casted to and from an integer type
+4. A double can be casted to and from a float.
+
+### Assignment rules
+
+This is not the same as casting. While casting says "interpret it as", assigning says "write it to".
+
+1. A basic type can be assigned to its type. All these assignments are by value.
+2. A basic type can be assigned to the type it can be casted to.
+
 
 ## User defined types
 
