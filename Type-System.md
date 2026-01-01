@@ -70,7 +70,7 @@ type Node<T> {
 }
 
 function Node<T>.nonNon(self: Node<T>) {
-  if(self.left == null) {
+  if(self.left != null) {
     return self.left;
   } else {
     return self.right;
