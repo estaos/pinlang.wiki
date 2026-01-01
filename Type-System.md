@@ -6,6 +6,7 @@
 3. int16
 4. int32
 5. int64
+6. pointer - poits to a type or is a void*
 
 ### Text
 1. char - 8 bit ASCII character
@@ -37,9 +38,8 @@ This is not the same as casting. While casting says "interpret it as", assigning
 ## User defined types
 
 There are 3 types of user defined types
-1. Function types - Defined through function `typedef`
-2. Enumerated types - Integer based enumeration
-3. Interfaces - Similar to TS interfaces and define the shape of a struct instance. Interfaces can also have methods defined on them. It is the declaration of instances that meet an interface that will create a struct. Interfaces can be extended by other interfaces. Interface types can be passed by value, by pointer, or by reference. By default they are passed by value. A * can be used to mean by pointer. The & can be used to mean by reference. By reference simply wraps the object in a smart pointer with reference counting. Interfaces can also define Destructors that will be called when the object goes out of scope.
+1. Function types - Defined through function `typedef`. Can also be implicitly defined when a function is defined.
+3. struct - For grouping other data types into a single type.
 
 
 
