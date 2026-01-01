@@ -43,5 +43,10 @@ There are 3 types of user defined types
 
 ### Functions
 
-Functions have type parameters (with optional bounds), optional formal parameters and an optional return type. If no return type is specified, the function is void and cannot return a value. If a function has a return type, then the value it returns must be convertible (able to be casted) to the return type.
+Functions have optional type parameters (with optional bounds), optional formal parameters and an optional return type. If no return type is specified, the function is void and cannot return a value. If a function has a return type, then the value it returns must be convertible (able to be casted) to the return type.
+
+A function can be overloaded. A valid overload must:
+1. Have the same name as the existing function
+2. Take in a different number of parameters than the existing function OR
+3. Take in a different (non generic) type of parameters than the existing function.
 
