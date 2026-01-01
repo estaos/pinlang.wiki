@@ -41,5 +41,7 @@ There are 3 types of user defined types
 1. Function types - Defined through function `typedef`. Can also be implicitly defined when a function is defined.
 3. struct - For grouping other data types into a single type.
 
+### Functions
 
+Functions have type parameters (with optional bounds), optional formal parameters and an optional return type. If no return type is specified, the function is void and cannot return a value. If a function has a return type, then the value it returns must be convertible (able to be casted) to the return type.
 
