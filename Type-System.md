@@ -78,4 +78,18 @@ function Node<T>.nonNon(self: Node<T>) {
 }
 ```
 
-Notice that the type parameters need to be redefined and must match up with the ones in the type.
+Notice that the type parameters need to be redefined and must match up with the ones in the type. Below is an example of instantiating a struct.
+
+```js
+var node = Node<double> {
+  left: 0.0,
+  right: 9
+}
+```
+
+#### nested structs
+
+Structs can also be nested. The inner struct is anonymous (i.e it does not have a name):
+
+
+
