@@ -136,3 +136,8 @@ var vector2D = {
 
 1. Unless you explicitly decide to work with pointers, all objects are assigned by value (shallow copying).
 2. An object can be assigned to another object provided the object can be casted to the type of that object. This is because, during assignment, the value will first be casted to the target variable type and then assigned to the target variable.
+
+## Assignment Rules for arrays
+
+1. An array of one type cannot be casted to an array of another type.
+2. The only exception to this is char and int8 arrays. these can be casted in either direction since no type promotion or demotion is required.
