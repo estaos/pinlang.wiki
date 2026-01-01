@@ -122,3 +122,11 @@ var vector2D = {
 }
 ```
 
+#### Casting rules
+
+1. An object can be casted to another struct provided the target type is a sub type of the object type. This will create a new rvalue instance of the target type and copy over, from the source object, the values the target type needs. Therefore, anywhere a struct is expected, all super types of that struct can also be passed.
+
+#### Assignment rules
+
+1. Unless you explicitly decide to work with pointers, all objects are assigned by value (shallow copying).
+2. An object can be assigned to another object provided the object can be casted to the type of that object. This is because, during assignment, the value will first be casted to the target variable type and then assigned to the target variable.
