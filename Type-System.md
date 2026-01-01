@@ -91,5 +91,23 @@ var node = Node<double> {
 
 Structs can also be nested. The inner struct is anonymous (i.e it does not have a name):
 
+```js
+type Person {
+  fullname: string;
+  address: {
+    line1: string;
+    line2: string;
+  }
+}
 
+// Can be instantiated as follows:
+var p = Person {
+  fullname: "John Doe",
+  address: {
+    line1: "30 Katherine Street",
+    line2: "Sandton"
+  }
+}
+
+```
 
