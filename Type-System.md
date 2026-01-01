@@ -111,3 +111,14 @@ var p = Person {
 
 ```
 
+#### Anonymous structs
+
+An object can also be created without specifying the type (i.e struct). This creates an anonymous struct type will be defined and the object will be of that type.
+
+```js
+var vector2D = {
+  x: 3.2,
+  y: 7.4
+}
+```
+
