@@ -1,10 +1,28 @@
 ## Basic Types
 
-1. Integers - `char`, `short`, `long`, `long long`. By default they are unsigned but can be signed with the `signed` qualifier. Size specific aliases, like `uint_16` are defined in the standard library.
-2. Floating point - `float`, `double`, `long double`.
-3. Void - Means no value for function return types. `void` means it points to any data type.
+### Integer/binary types
+1. int8 - This is a byte
+2. int16
+3. int16
+4. int32
+5. int64
 
-Note that there is no primitive type for `boolean`. This is because C does not have a built in type for bool (zero integer type means false) so chances are, there are libraries or packages that have been written to return ints for boolean values and we need to be be able to seamlessly interop with them.
+### Text
+1. char - 8 bit ASCII character
+
+### Logical
+1. boolean
+
+String class built into the standard library will make use of an array of char and int8.
+
+### Float
+1. float - 32 bit
+2. double
+
+### Casting rules
+
+1. char can be casted to int8
+2. An integer type can be casted to another integer type if the integer type it is being casted to is smaller  than or equal to it. For example. int16 can be casted to int8 but not the otherway around. This is to prevent memory leaks. We cannot allow the reading of 
 
 ## User defined types
 
