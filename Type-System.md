@@ -39,7 +39,7 @@ This is not the same as casting. While casting says "interpret it as", assigning
 
 There are 3 types of user defined types
 1. Function types - Defined through function `typedef`. Can also be implicitly defined when a function is defined.
-3. struct - For grouping other data types into a single type.
+3. struct - A blueprint for grouping other data types into a single type.
 
 ### Functions
 
@@ -47,5 +47,9 @@ Functions have optional type parameters (with optional bounds), optional formal 
 
 A function cannot be overloaded. A function can accept and return any data type including pointers.
 
+### Structs
 
+Structs can be defined using the `type` keyword. Structs can also have generic parameters. Unlike tradition pin structs, pin structs can have methods.
+
+####
 
