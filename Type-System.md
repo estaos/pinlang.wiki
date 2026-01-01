@@ -47,6 +47,12 @@ Functions have optional type parameters (with optional bounds), optional formal 
 
 A function cannot be overloaded. A function can accept and return any data type including pointers.
 
+#### Casting rules
+TODO:
+
+#### Assignment rules
+TODO:
+
 ### Structs
 
 Structs can be defined using the `type` keyword. Structs can also have generic parameters. Unlike tradition pin structs, pin structs can have methods.
