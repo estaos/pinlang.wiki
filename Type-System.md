@@ -51,5 +51,14 @@ A function cannot be overloaded. A function can accept and return any data type 
 
 Structs can be defined using the `type` keyword. Structs can also have generic parameters. Unlike tradition pin structs, pin structs can have methods.
 
-####
+#### Generic Parameter
+
+```js
+type Node<T> {
+  item: T*;
+}
+```
+
+item is a pointer to some generic type. Note that just like with functions the type paramaters can also be bound.
+
 
