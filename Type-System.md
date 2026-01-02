@@ -53,7 +53,7 @@ A function can be casted to another function type, provided:
 1. The two function types take the same number of parameters OR the function takes less number of parameters than the target function type but its last parameter is a var-args parameter.
 2. If the function returns a value, the return value of the function must be able to be casted to the return type of the target function type.
 3. If the function returns void, the target function type must also return void.
-4. 
+4. Each parameter type of the target function type can be casted to its corresponding parameter in the function type.
 
 #### Assignment rules
 TODO:
