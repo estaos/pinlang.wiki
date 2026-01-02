@@ -57,7 +57,8 @@ A function can be casted to another function type, provided:
 5. If the target function type is generic then the target function type is determined by first expanding the generic type with arguments from the function being casted from and then the casting rules are applied.
 
 #### Assignment rules
-TODO:
+
+1. Similar to basic types, a function can be assigned to a function type it can be casted to.
 
 ### Structs
 
