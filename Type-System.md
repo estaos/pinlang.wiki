@@ -26,13 +26,13 @@ String class built into the standard library will make use of an array of char a
 2. An integer type can be casted to another integer type. Since char can be casted to int8 and int8 can be casted to any integer type, char can be casted to any integer type.
 3. A float type can be casted to and from an integer type
 4. A double can be casted to and from a float.
+5. A basic type can be casted to itself
 
 ### Assignment rules
 
 This is not the same as casting. While casting says "interpret it as", assigning says "write it to".
 
-1. A basic type can be assigned to its type. All these assignments are by value.
-2. A basic type can be assigned to the type it can be casted to.
+1. A basic type can be assigned to the type it can be casted to. All assignments are by value.
 
 
 ## User defined types
