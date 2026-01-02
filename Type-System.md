@@ -45,7 +45,7 @@ There are 3 types of user defined types
 
 Functions have optional type parameters (with optional bounds), optional formal parameters and an optional return type. If no return type is specified, the function is void and cannot return a value. If a function has a return type, then the value it returns must be convertible (able to be casted) to the return type.
 
-A function cannot be overloaded. A function can accept and return any data type including pointers.
+A function cannot be overloaded. A function can accept and return any data type including pointers. The var-args of a function can take any type, including void.
 
 #### Casting rules
 
