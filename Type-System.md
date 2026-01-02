@@ -51,7 +51,12 @@ A function cannot be overloaded. A function can accept and return any data type 
 TODO:
 
 #### Assignment rules
-TODO:
+
+A function can be casted to another function type, provided:
+1. The two function types take the same number of arguments
+2. If the function returns a value, the return value of the function must be able to be casted to the return type of the target function type.
+3. If the function returns void, the target function type must also return void.
+4. 
 
 ### Structs
 
