@@ -68,18 +68,43 @@ Structs can be defined using the `type` keyword. Structs can also have generic p
 
 ```js
 type Node<T> {
-  item: T*;
+  var item: T*;
 }
 ```
 
 item is a pointer to some generic type. Note that just like with functions the type parameters can also be bound.
 
+#### Struct fields can have default values
+
+When a struct field is defined with a default value, then on instantiation, if the value is not specified, the default is assigned.
+
+```js
+type Node<T> {
+  var item: T* = null;
+}
+```
+
+Just like with a variable declaration, if the field has a default value then the type is optional.
+
+```js
+
+function getMyInt(): int32 {
+  return 65;
+}
+
+type NumberHolder {
+  var item = getMyInt();
+}
+```
+
+In this example, the type of item will be int32 and all future assignments should assign int32.
+
 #### Adding methods to a struct
 
 ```js
 type Node<T> {
-  left: T*;
-  right: T*;
+  var left: T*;
+  var right: T*;
 }
 
 function Node<T>.nonNon(self: Node<T>) {
@@ -106,10 +131,10 @@ Structs can also be nested. The inner struct is anonymous (i.e it does not have 
 
 ```js
 type Person {
-  fullname: string;
-  address: {
-    line1: string;
-    line2: string;
+  var fullname: string;
+  var address: {
+    var line1: string;
+    var line2: string;
   }
 }
 
