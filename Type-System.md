@@ -54,6 +54,7 @@ A function can be casted to another function type, provided:
 2. If the function returns a value, the return value of the function must be able to be casted to the return type of the target function type.
 3. If the function returns void, the target function type must also return void.
 4. Each parameter type of the target function type can be casted to its corresponding parameter in the function type.
+5. If the target function type is generic then the target function type is determined by first expanding the generic type with arguments from the function being casted from and then the casting rules are applied.
 
 #### Assignment rules
 TODO:
