@@ -3,10 +3,9 @@
 ### Integer/binary types
 1. int8 - This is a byte
 2. int16
-3. int16
-4. int32
-5. int64
-6. pointer - points to a type or is a void*
+3. int32
+4. int64
+5. pointer - points to a type or is a void*
 
 ### Text
 1. char - 8 bit ASCII character
